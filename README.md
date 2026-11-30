@@ -24,7 +24,7 @@ This repo is the front door. Raw notes, research synthesis, project maps, and wh
 - **GitHub:** [@bettercallzaal](https://github.com/bettercallzaal) — 103 repos
 - **X:** [@bettercallzaal](https://x.com/bettercallzaal)
 - **LinkedIn:** [linkedin.com/in/zaalp](https://www.linkedin.com/in/zaalp)
-- **Book a call:** [calendly.com/zaalp99/30minmeeting](https://calendly.com/zaalp99/30minmeeting)
+- **Book a call:** [Email](mailto:info@thezao.com)
 
 ## How this is built
 

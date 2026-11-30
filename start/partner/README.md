@@ -52,8 +52,8 @@ In rough priority order:
 
 ## How to reach me
 
-- **Calendly:** [30 min, any time](https://calendly.com/zaalp99/30minmeeting)
-- **Email:** zaalp99 [at] gmail
+- **Email:** [info@thezao.com](mailto:info@thezao.com)
+- **Email:** info@thezao.com
 - **X DM:** [@bettercallzaal](https://x.com/bettercallzaal)
 - **LinkedIn:** [linkedin.com/in/zaalp](https://www.linkedin.com/in/zaalp)
 - **Farcaster:** [`@bettercallzaal`](https://farcaster.xyz/bettercallzaal)

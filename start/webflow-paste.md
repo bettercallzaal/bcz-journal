@@ -49,7 +49,7 @@
 ### I'm a builder
 - Read 200+ research docs → https://github.com/bettercallzaal/zaoos/tree/main/research
 - Fork ZAOOS → https://github.com/bettercallzaal/zaoos/blob/main/FORK.md
-- Book a call → https://calendly.com/zaalp99/30minmeeting
+- Book a call → mailto:info@thezao.com
 
 ### I'm a fan
 - Watch a battle → https://www.wavewarz.com

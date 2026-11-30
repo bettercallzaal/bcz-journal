@@ -49,7 +49,7 @@ The single file you'll want to edit is [`community.config.ts`](https://github.co
 
 If you have a project where any of this is relevant — gated communities, music infra, on-chain reputation, Farcaster mini-apps, agent workflows — book time. I do paid consulting under "the Connector Treatment": problem-solving introductions, infrastructure builds, event production.
 
-→ [calendly.com/zaalp99/30minmeeting](https://calendly.com/zaalp99/30minmeeting)
+→ [Email](mailto:info@thezao.com)
 
 ## Why this might be interesting
 
@@ -61,8 +61,8 @@ If you have a project where any of this is relevant — gated communities, music
 
 - It's not generic. It's opinionated about Farcaster + Base/Optimism + Supabase. If you want a different stack, fork won't be useful.
 - It's not stable. Active development, not a maintained product release.
-- It's not free labor. I'm not going to debug your fork unsolicited. Calendly link if you want help.
+- It's not free labor. I'm not going to debug your fork unsolicited. Email link if you want help.
 
 ---
 
-[← Back to start](../) · [Project index](../../projects/) · [Research mirror](../../research/) · [Calendly](https://calendly.com/zaalp99/30minmeeting)
+[← Back to start](../) · [Project index](../../projects/) · [Research mirror](../../research/) · [Email](mailto:info@thezao.com)

@@ -105,4 +105,4 @@ Built on the open-source [ORDAO](https://github.com/sim31/ordao) governance tool
 
 [Zaal Panthaki](https://github.com/bettercallzaal) — based in Ellsworth, Maine. RIT-trained automation engineer at The Jackson Laboratory. Founder of The ZAO, co-founder of WaveWarZ, runs the daily newsletter, ships from a 100+ repo GitHub.
 
-[bettercallzaal.com](https://bettercallzaal.com) · [@bettercallzaal](https://x.com/bettercallzaal) · [linkedin.com/in/zaalp](https://www.linkedin.com/in/zaalp) · [book a call](https://calendly.com/zaalp99/30minmeeting)
+[bettercallzaal.com](https://bettercallzaal.com) · [@bettercallzaal](https://x.com/bettercallzaal) · [linkedin.com/in/zaalp](https://www.linkedin.com/in/zaalp) · [email](mailto:info@thezao.com)
